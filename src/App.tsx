@@ -18,18 +18,18 @@ export default function App() {
 
   const handleDiscussSimilarProject = (projectTitle: string) => {
     setContactPrefill({
-      topic: 'Làm Web App quản trị / theo yêu cầu',
+      topic: 'Làm web quản trị nội bộ',
       note: `Tôi quan tâm giải pháp tương tự dự án "${projectTitle}". Mong muốn trao đổi thêm về phạm vi và báo giá dự kiến.`,
     });
     navigate('/lien-he');
   };
 
   const handleSelectServiceForQuote = (serviceTitle: string) => {
-    const mappedTopic = serviceTitle.includes('Landing Page')
-      ? 'Thiết kế Landing Page / Website chuẩn SEO'
-      : serviceTitle.includes('MVP')
-        ? 'Xây dựng MVP cho Startup'
-        : 'Làm Web App quản trị / theo yêu cầu';
+    const mappedTopic = serviceTitle.includes('quản trị')
+      ? 'Làm web quản trị nội bộ'
+      : serviceTitle.includes('Backend')
+        ? 'Backend API & cơ sở dữ liệu'
+        : 'Làm website doanh nghiệp / bán hàng';
 
     setContactPrefill({
       topic: mappedTopic,
@@ -41,7 +41,7 @@ export default function App() {
   const handleRecruiterInquiry = () => {
     setContactPrefill({
       topic: 'Trao đổi cơ hội tuyển dụng',
-      note: 'Chào An, tôi đại diện bộ phận tuyển dụng muốn trao đổi về vị trí Frontend / Full-Stack Engineer.',
+      note: 'Chào An, tôi đại diện bộ phận tuyển dụng muốn trao đổi về vị trí .NET / Backend Developer.',
     });
     navigate('/lien-he');
   };

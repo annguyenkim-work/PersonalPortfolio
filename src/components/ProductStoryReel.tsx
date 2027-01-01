@@ -102,7 +102,7 @@ export function ProductStoryReel() {
             Product Storytelling · Phim ngắn tương tác 18 giây
           </p>
           <h2 className="mt-3 font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111113]">
-            Không bán giao diện dựng sẵn. Tôi giải bài toán bằng phần mềm vừa vặn.
+            Từ quy trình rời rạc đến một hệ thống thống nhất
           </h2>
           <p className="mt-4 text-base text-[#52525B] leading-relaxed">
             Xem trực quan cách một quy trình rời rạc được chuyển hóa thành Web App tinh gọn qua 3
@@ -123,7 +123,7 @@ export function ProductStoryReel() {
                     ? 'Điểm nghẽn vận hành'
                     : activeIndex === 1
                       ? 'Thiết kế luồng tối giản'
-                      : 'Kiến trúc mở rộng & SEO'}
+                      : 'Kiến trúc dễ bảo trì'}
                 </span>
                 <span className="font-mono text-[#71717A] tabular-nums shrink-0">
                   {formatSeconds(elapsedMs)} / {formatSeconds(totalMs)}
@@ -145,19 +145,19 @@ export function ProductStoryReel() {
                         style={{ animationDelay: '0.05s' }}
                       >
                         <div className="flex items-center justify-between text-[11px] font-mono text-[#71717A]">
-                          <span>Lich_kham_T12_v4.xlsx</span>
+                          <span>Ton_kho_T12_v4.xlsx</span>
                           <span>428 dòng</span>
                         </div>
                         <div className="space-y-1.5 text-xs">
                           <div className="grid grid-cols-3 gap-2 py-1 border-b border-[#F4F4F5] text-[#52525B]">
                             <span className="font-mono tabular-nums">14:00</span>
                             <span className="col-span-2 truncate text-[#111113]">
-                              Trùng lịch BS. Minh
+                              Lệch số lượng mã A01
                             </span>
                           </div>
                           <div className="grid grid-cols-3 gap-2 py-1 text-[#71717A]">
                             <span className="font-mono tabular-nums">14:00</span>
-                            <span className="col-span-2 truncate">Chưa cập nhật chi nhánh 2</span>
+                            <span className="col-span-2 truncate">Chưa cập nhật kho 2</span>
                           </div>
                         </div>
                       </div>
@@ -172,10 +172,10 @@ export function ProductStoryReel() {
                           <span>+28 tin chưa đọc</span>
                         </div>
                         <p className="text-xs text-[#111113] leading-relaxed">
-                          “Em ơi gửi lại file báo giá tháng trước của anh Hùng giúp chị, tìm không
-                          ra trong nhóm…”
+                          “Em ơi gửi lại file báo giá tháng trước giúp chị, tìm không ra
+                          trong nhóm…”
                         </p>
-                        <p className="text-[11px] text-[#71717A]">Lễ tân · 14:02</p>
+                        <p className="text-[11px] text-[#71717A]">Kinh doanh · 14:02</p>
                       </div>
                     </div>
 
@@ -188,7 +188,7 @@ export function ProductStoryReel() {
                         Hệ quả thường gặp khi vận hành thủ công
                       </span>
                       <span className="font-mono text-xs text-[#B91C1C] tabular-nums">
-                        6 phút tra cứu · 35% sót lịch hẹn
+                        Khó tra cứu · dễ sai số
                       </span>
                     </div>
                   </div>
@@ -200,10 +200,10 @@ export function ProductStoryReel() {
                     {/* Minimalist App Header */}
                     <div className="px-4 py-2.5 border-b border-[#E4E4E7] flex items-center justify-between text-xs">
                       <span className="font-display font-semibold text-[#111113]">
-                        Bảng điều phối ngày
+                        Đơn hàng trong ngày
                       </span>
                       <span className="font-mono text-[11px] text-[#71717A] tabular-nums">
-                        Phản hồi 85ms · 3 bước hoàn tất
+                        Ví dụ minh họa
                       </span>
                     </div>
 
@@ -218,7 +218,7 @@ export function ProductStoryReel() {
                             09:00
                           </span>
                           <span className="text-xs sm:text-sm font-medium text-[#111113] truncate">
-                            Nguyễn Lan Anh · Khám định kỳ
+                            Đơn #001 · Bán lẻ
                           </span>
                         </div>
                         <span className="text-[11px] text-[#52525B] shrink-0">Đã hoàn tất</span>
@@ -235,10 +235,10 @@ export function ProductStoryReel() {
                           </span>
                           <div className="min-w-0">
                             <p className="text-xs sm:text-sm font-semibold text-[#111113] truncate">
-                              Trần Hoàng Nam · Tư vấn phác đồ
+                              Đơn #002 · Đại lý
                             </p>
                             <p className="text-[11px] text-[#52525B] truncate">
-                              BS. Minh · Phòng 02 · Không trùng lịch
+                              Kho 1 · Đủ tồn · Trong hạn mức
                             </p>
                           </div>
                         </div>
@@ -249,7 +249,7 @@ export function ProductStoryReel() {
                               className="w-3 h-3 story-confirm-reveal"
                               aria-hidden="true"
                             />
-                            <span>Xác nhận lịch</span>
+                            <span>Xác nhận đơn</span>
                           </span>
 
                           {/* Animated Pointer Indicator */}
@@ -277,7 +277,7 @@ export function ProductStoryReel() {
                             14:00
                           </span>
                           <span className="text-xs sm:text-sm font-medium text-[#111113] truncate">
-                            Lê Minh Khôi · Tái khám sau 30 ngày
+                            Đơn #003 · Dự án
                           </span>
                         </div>
                         <span className="text-[11px] text-[#52525B] shrink-0">Chờ tiếp nhận</span>
@@ -295,27 +295,27 @@ export function ProductStoryReel() {
                         className="story-slide bg-white border border-[#E4E4E7] rounded-lg p-3.5"
                         style={{ animationDelay: '0.08s' }}
                       >
-                        <p className="font-mono text-[11px] text-[#1D4ED8]">01 · Frontend</p>
+                        <p className="font-mono text-[11px] text-[#1D4ED8]">01 · Kiến trúc</p>
                         <p className="text-xs font-semibold text-[#111113] mt-0.5">
-                          React + TypeScript mô-đun hóa
+                          ASP.NET Core phân lớp
                         </p>
                       </div>
                       <div
                         className="story-slide bg-white border border-[#E4E4E7] rounded-lg p-3.5"
                         style={{ animationDelay: '0.22s' }}
                       >
-                        <p className="font-mono text-[11px] text-[#1D4ED8]">02 · SEO & Tốc độ</p>
+                        <p className="font-mono text-[11px] text-[#1D4ED8]">02 · Dữ liệu</p>
                         <p className="text-xs font-semibold text-[#111113] mt-0.5">
-                          Semantic HTML · Schema.org · Core Web Vitals
+                          SQL Server · PostgreSQL
                         </p>
                       </div>
                       <div
                         className="story-slide bg-white border border-[#E4E4E7] rounded-lg p-3.5"
                         style={{ animationDelay: '0.36s' }}
                       >
-                        <p className="font-mono text-[11px] text-[#1D4ED8]">03 · Chuyển giao</p>
+                        <p className="font-mono text-[11px] text-[#1D4ED8]">03 · Chất lượng</p>
                         <p className="text-xs font-semibold text-[#111113] mt-0.5">
-                          100% mã nguồn sạch, sẵn sàng mở rộng
+                          Kiểm tra đầu vào và kiểm thử tự động
                         </p>
                       </div>
                     </div>
@@ -327,10 +327,10 @@ export function ProductStoryReel() {
                     >
                       <div className="flex items-baseline justify-between gap-2">
                         <span className="text-xs font-medium text-[#111113]">
-                          Hiệu quả vận hành & SEO
+                          Hệ thống lớn dần
                         </span>
                         <span className="font-mono text-xs font-semibold text-[#1D4ED8] tabular-nums">
-                          98/100
+                          Minh họa
                         </span>
                       </div>
 
@@ -338,7 +338,7 @@ export function ProductStoryReel() {
                         viewBox="0 0 240 110"
                         className="w-full h-24 overflow-visible"
                         role="img"
-                        aria-label="Biểu đồ minh họa tăng trưởng lưu lượng tự nhiên và hiệu năng sau khi tối ưu kiến trúc"
+                        aria-label="Hình minh họa hệ thống mở rộng dần theo thời gian"
                       >
                         <line
                           x1="0"
@@ -383,8 +383,8 @@ export function ProductStoryReel() {
                       </svg>
 
                       <div className="pt-2 border-t border-[#F4F4F5] flex items-center justify-between text-[11px] text-[#52525B] font-mono tabular-nums">
-                        <span>Tải trang &lt; 1.2s</span>
-                        <span className="text-[#111113] font-medium">+145% liên hệ</span>
+                        <span>Từng module</span>
+                        <span className="text-[#111113] font-medium">Dễ mở rộng</span>
                       </div>
                     </div>
                   </div>
@@ -427,7 +427,7 @@ export function ProductStoryReel() {
                             ? 'Bài toán thực tế'
                             : index === 1
                               ? 'Giao diện tối giản'
-                              : 'Kiến trúc & SEO'}
+                              : 'Kiến trúc'}
                         </p>
                       </button>
                     );

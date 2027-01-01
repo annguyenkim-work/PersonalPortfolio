@@ -26,14 +26,13 @@ export function ServicesPage({
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="max-w-2xl pb-10 border-b border-[#E4E4E7]">
             <p className="text-xs font-medium text-[#1D4ED8]">
-              Dịch vụ phát triển Web App theo yêu cầu
+              Dịch vụ phát triển web
             </p>
             <h1 className="mt-3 font-display text-[clamp(2rem,3.6vw,3rem)] font-semibold tracking-tight leading-[1.15] text-[#111113]">
-              Giải pháp may đo cho từng giai đoạn tăng trưởng
+              Làm website và web app theo đúng quy trình của bạn
             </h1>
             <p className="mt-4 text-base text-[#52525B] leading-relaxed">
-              Không giỏ hàng, không gói dịch vụ rập khuôn. Tôi tư vấn phạm vi vừa đủ để sản phẩm
-              sớm đi vào vận hành, báo giá rõ ràng từng hạng mục trước khi bắt đầu.
+              Tôi trao đổi để chốt phạm vi vừa đủ, báo giá trước khi bắt đầu.
             </p>
           </div>
 
@@ -98,7 +97,7 @@ export function ServicesPage({
             <div>
               <p className="text-xs font-medium text-[#1D4ED8]">Quy trình triển khai</p>
               <h2 className="mt-2 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#111113]">
-                Minh bạch từng bước trước khi thanh toán
+                Bốn bước từ trao đổi đến bàn giao
               </h2>
             </div>
             <a
@@ -106,7 +105,7 @@ export function ServicesPage({
               onClick={(event) => handleLinkClick(event, '/lien-he')}
               className="text-sm font-medium text-[#1D4ED8] hover:text-[#1E40AF] transition-colors duration-150 whitespace-nowrap shrink-0"
             >
-              Bắt đầu từ Bước 01 miễn phí →
+              Bắt đầu trao đổi →
             </a>
           </div>
 

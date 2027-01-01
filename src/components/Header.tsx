@@ -74,7 +74,7 @@ export function Header({ route, onNavigate }: HeaderProps) {
                 : 'text-white bg-[#1D4ED8] hover:bg-[#1E40AF]'
             }`}
           >
-            Nhận báo giá
+            Liên hệ
           </a>
           <button
             type="button"
@@ -113,7 +113,7 @@ export function Header({ route, onNavigate }: HeaderProps) {
               onClick={(event) => handleLinkClick(event, '/lien-he')}
               className="mt-3 inline-flex items-center justify-center px-4 py-3 text-sm font-medium text-white bg-[#1D4ED8] rounded-md hover:bg-[#1E40AF] transition-colors duration-150"
             >
-              Nhận báo giá dự án
+              Liên hệ trao đổi
             </a>
           </nav>
         </div>

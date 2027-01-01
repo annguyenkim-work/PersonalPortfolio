@@ -9,9 +9,9 @@ interface ContactHubProps {
 }
 
 const INQUIRY_TOPICS = [
-  'Làm Web App quản trị / theo yêu cầu',
-  'Thiết kế Landing Page / Website chuẩn SEO',
-  'Xây dựng MVP cho Startup',
+  'Làm web quản trị nội bộ',
+  'Làm website doanh nghiệp / bán hàng',
+  'Backend API & cơ sở dữ liệu',
   'Trao đổi cơ hội tuyển dụng',
 ] as const;
 
@@ -124,8 +124,7 @@ export function ContactHub({
             </h2>
           )}
           <p className="mt-4 text-base text-[#52525B] leading-relaxed">
-            Website không sử dụng giỏ hàng hay quy trình đặt mua rườm rà. Hãy chọn kênh thuận tiện
-            nhất bên dưới để nhắn trực tiếp — tôi phản hồi trong vòng 2–4 giờ làm việc.
+            Chọn kênh thuận tiện nhất bên dưới để liên hệ trực tiếp với tôi.
           </p>
         </div>
 
@@ -133,7 +132,7 @@ export function ContactHub({
           {/* Left column: 4 Direct Contact Channels (Zalo, Facebook, SĐT, Gmail) */}
           <div className="lg:col-span-6 space-y-4">
             <h3 className="font-display text-sm font-semibold text-[#111113]">
-              4 kênh liên hệ trực tiếp
+              Kênh liên hệ trực tiếp
             </h3>
 
             <div className="divide-y divide-[#E4E4E7] border border-[#E4E4E7] rounded-xl bg-[#FAFAFA]">
@@ -200,7 +199,7 @@ export function ContactHub({
                 </h3>
                 <p className="text-sm text-[#52525B]">
                   Điền nhanh 3 thông tin để tạo nội dung gửi qua email hoặc sao chép dán vào
-                  Zalo / Facebook (không lưu dữ liệu trên máy chủ).
+                  Zalo (không lưu dữ liệu trên máy chủ).
                 </p>
               </div>
 
@@ -281,7 +280,7 @@ export function ContactHub({
                     setDetails(event.target.value);
                     if (validationError) setValidationError('');
                   }}
-                  placeholder="Ví dụ: Cần làm Web App đặt lịch và quản lý khách hàng cho 2 chi nhánh spa, cần báo giá trọn gói và thời gian hoàn thiện..."
+                  placeholder="Ví dụ: Cần làm Web App đặt lịch và quản lý khách hàng cho 2 chi nhánh spa, cần báo giá và thời gian hoàn thiện..."
                   className="w-full px-3.5 py-2.5 text-sm text-[#111113] bg-white border border-[#D4D4D8] rounded-md placeholder:text-[#A1A1AA] focus:border-[#1D4ED8] focus:outline-none resize-y"
                 />
               </div>
@@ -307,14 +306,6 @@ export function ContactHub({
                     >
                       Mở Zalo
                     </a>
-                    <a
-                      href={PROFILE_INFO.facebookUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline underline-offset-2 whitespace-nowrap"
-                    >
-                      Mở Facebook
-                    </a>
                   </div>
                 </div>
               )}
@@ -335,7 +326,7 @@ export function ContactHub({
                   className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-medium text-[#111113] bg-white border border-[#D4D4D8] rounded-md hover:border-[#111113] transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   <Copy className="w-4 h-4" aria-hidden="true" />
-                  <span>Sao chép để gửi Zalo / FB</span>
+                  <span>Sao chép để gửi Zalo</span>
                 </button>
               </div>
             </div>

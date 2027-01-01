@@ -8,8 +8,8 @@ type ProjectFilter = 'Tất cả' | CaseStudy['category'];
 const PROJECT_FILTERS: ProjectFilter[] = [
   'Tất cả',
   'Quản trị vận hành',
-  'Sản phẩm Web',
-  'Thương mại & Dịch vụ',
+  'Thương mại điện tử',
+  'Website doanh nghiệp',
 ];
 
 interface ProjectsPageProps {
@@ -40,11 +40,11 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
               Dự án tiêu biểu · Product Case Studies
             </p>
             <h1 className="mt-3 font-display text-[clamp(2rem,3.6vw,3rem)] font-semibold tracking-tight leading-[1.15] text-[#111113]">
-              Câu chuyện phía sau từng sản phẩm đã bàn giao
+              Câu chuyện phía sau từng dự án
             </h1>
             <p className="mt-4 text-base text-[#52525B] leading-relaxed">
-              Mỗi dự án được trình bày theo cấu trúc vấn đề thực tế, quyết định thiết kế, kiến trúc
-              kỹ thuật và tác động đo lường sau khi vận hành.
+              Mỗi dự án được trình bày theo bài toán, cách làm, kiến trúc và hiện trạng. Ảnh là bản
+              thiết kế giao diện với dữ liệu minh họa.
             </p>
           </div>
 
@@ -189,7 +189,7 @@ export function ProjectsPage({ onNavigate }: ProjectsPageProps) {
               Bạn đang có bài toán tương tự cần giải quyết bằng Web App?
             </p>
             <p className="text-sm text-[#52525B]">
-              Nhắn trực tiếp qua Zalo, SĐT hoặc Gmail để trao đổi phương án phù hợp nhất.
+              Nhắn trực tiếp qua Zalo, điện thoại hoặc email để trao đổi phương án phù hợp nhất.
             </p>
           </div>
           <a

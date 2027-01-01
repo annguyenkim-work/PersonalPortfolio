@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, Check, Copy } from 'lucide-react';
-import { EXPERIENCES, PROFILE_INFO, SKILL_GROUPS } from '../data/siteContent';
-import { ResilientImage } from '../components/ResilientImage';
+import { EDUCATION, EXPERIENCES, PROFILE_INFO, SKILL_GROUPS } from '../data/siteContent';
 
 type DossierTab = 'experience' | 'skills';
 
@@ -11,16 +10,16 @@ interface ResumePageProps {
 
 const ENGINEERING_STANDARDS = [
   {
-    title: 'Mã nguồn TypeScript sạch & dễ review',
-    detail: 'Cấu trúc mô-đun rõ ràng, đặt tên nhất quán, giảm thiểu kỹ thuật nợ để thành viên mới tiếp cận nhanh.',
+    title: 'Mã nguồn phân lớp, dễ review',
+    detail: 'Tách rõ trách nhiệm giữa các lớp, đặt tên nhất quán để thành viên mới đọc và sửa được.',
   },
   {
-    title: 'Ưu tiên Core Web Vitals & SEO kỹ thuật',
-    detail: 'Chủ động tối ưu tốc độ tải, kích thước gói mã, Semantic HTML và khả năng tiếp cận WCAG AA.',
+    title: 'Dữ liệu đúng trước, nhanh sau',
+    detail: 'Kiểm tra đầu vào, xử lý tranh chấp dữ liệu, rồi đo và tối ưu truy vấn.',
   },
   {
-    title: 'Giao tiếp thẳng thắn cùng PM & Designer',
-    detail: 'Biết đặt câu hỏi đúng về bài toán người dùng, đề xuất đánh đổi kỹ thuật hợp lý thay vì chỉ làm theo yêu cầu bề mặt.',
+    title: 'Trao đổi thẳng với BA và khách hàng',
+    detail: 'Hỏi rõ nghiệp vụ, nêu đánh đổi kỹ thuật và thống nhất trước khi làm.',
   },
 ];
 
@@ -45,14 +44,11 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Column: Editorial Portrait & Quick Recruiter Actions */}
             <div className="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
-              <div className="overflow-hidden rounded-xl border border-[#E4E4E7] bg-white">
-                <ResilientImage
-                  src={PROFILE_INFO.portraitImage}
-                  alt="Chân dung kỹ sư phần mềm Nguyễn Kim An"
-                  fallbackTitle={PROFILE_INFO.fullName}
-                  className="w-full aspect-[3/4] object-cover object-top"
-                  priority
-                />
+              <div
+                aria-hidden="true"
+                className="hidden lg:flex aspect-square items-center justify-center rounded-xl border border-[#E4E4E7] bg-white font-display text-6xl font-semibold text-[#1D4ED8]"
+              >
+                KA
               </div>
 
               <div className="space-y-3">
@@ -70,6 +66,15 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
                 <p className="font-mono text-xs text-[#52525B]">
                   {PROFILE_INFO.email} · {PROFILE_INFO.phoneDisplay}
                 </p>
+
+                <a
+                  href={PROFILE_INFO.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block font-mono text-xs text-[#1D4ED8] hover:text-[#1E40AF]"
+                >
+                  {PROFILE_INFO.githubHandle}
+                </a>
 
                 <div className="pt-2 flex flex-wrap items-center gap-2.5">
                   <button
@@ -89,12 +94,12 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
                     {emailCopied ? (
                       <>
                         <Check className="w-3.5 h-3.5 text-[#1D4ED8]" aria-hidden="true" />
-                        <span className="text-[#1D4ED8]">Đã chép Gmail</span>
+                        <span className="text-[#1D4ED8]">Đã chép email</span>
                       </>
                     ) : (
                       <>
                         <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>Chép Gmail</span>
+                        <span>Chép email</span>
                       </>
                     )}
                   </button>
@@ -109,13 +114,11 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
                   Hồ sơ năng lực · Dành cho Nhà tuyển dụng & Tech Lead
                 </p>
                 <h1 className="font-display text-[clamp(2rem,3.6vw,3rem)] font-semibold tracking-tight leading-[1.15] text-[#111113]">
-                  Tư duy sản phẩm song hành cùng kỷ luật kỹ thuật
+                  .NET Developer: backend, cơ sở dữ liệu và dẫn dắt nhóm
                 </h1>
                 <p className="text-base text-[#52525B] leading-relaxed max-w-[65ch]">
-                  Với hơn 4 năm phát triển ứng dụng web thực tế, tôi làm việc hiệu quả cả khi đảm
-                  nhiệm trọn vòng đời sản phẩm cho khách hàng lẫn khi phối hợp trong đội ngũ kỹ sư
-                  chuyên sâu. Trọng tâm của tôi là kiến trúc Frontend chuẩn chỉnh, tốc độ thực thi
-                  cao và trải nghiệm người dùng mạch lạc.
+                  Hơn 4 năm tại FPT Software với kiến trúc backend, ứng dụng web và cơ sở dữ liệu. Đã qua
+                  các vai trò .NET Developer, Sublead, Team Leader và hiện là Backend Developer.
                 </p>
               </div>
 
@@ -184,6 +187,11 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
                       </ul>
                     </article>
                   ))}
+                  <article className="py-7 space-y-1">
+                    <p className="text-xs font-medium text-[#1D4ED8]">Học vấn</p>
+                    <h2 className="font-display text-lg font-semibold text-[#111113]">{EDUCATION.school}</h2>
+                    <p className="text-sm text-[#52525B]">{EDUCATION.degree} · {EDUCATION.period}</p>
+                  </article>
                 </div>
               )}
 
@@ -219,7 +227,7 @@ export function ResumePage({ onRecruiterInquiry }: ResumePageProps) {
       <section className="py-16 sm:py-20 bg-white border-t border-[#E4E4E7]">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <h2 className="font-display text-2xl font-semibold tracking-tight text-[#111113] mb-8">
-            Tiêu chuẩn làm việc khi đồng hành cùng đội ngũ sản phẩm
+            Cách tôi làm việc trong nhóm
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {ENGINEERING_STANDARDS.map((item, idx) => (

@@ -47,7 +47,7 @@ export function getPageSeoMeta(route: AppRoute): { title: string; description: s
       return {
         title: `Dự án tiêu biểu — ${brand}`,
         description:
-          'Các câu chuyện dự án Web App quản trị vận hành, cổng tra cứu B2B và website chuẩn SEO kèm số liệu đo lường thực tế.',
+          'ERP nội bộ, website bán hàng và website doanh nghiệp: bài toán, cách làm, kiến trúc và hiện trạng.',
       };
     case 'project-detail': {
       const study = CASE_STUDIES.find((item) => item.id === route.slug);
@@ -59,33 +59,33 @@ export function getPageSeoMeta(route: AppRoute): { title: string; description: s
       }
       return {
         title: `Dự án tiêu biểu — ${brand}`,
-        description: 'Chi tiết câu chuyện thiết kế và lập trình Web App theo yêu cầu.',
+        description: 'Chi tiết dự án web và phần mềm quản trị.',
       };
     }
     case 'services':
       return {
-        title: `Dịch vụ làm Web App theo yêu cầu — ${brand}`,
+        title: `Dịch vụ làm website & web app — ${brand}`,
         description:
-          'Thiết kế & lập trình Web App quản trị nội bộ, MVP cho Startup và Website chuẩn SEO. Quy trình minh bạch, báo giá trực tiếp.',
+          'Làm website doanh nghiệp, web quản trị nội bộ, website bán hàng và backend API bằng .NET.',
       };
     case 'resume':
       return {
-        title: `Hồ sơ năng lực Kỹ sư Phần mềm — ${brand}`,
+        title: `Hồ sơ .NET Developer — ${brand}`,
         description:
-          'Kinh nghiệm phát triển React, TypeScript, Next.js, Node.js và tiêu chuẩn kỹ thuật dành cho nhà tuyển dụng & đội ngũ sản phẩm.',
+          'Kinh nghiệm tại FPT Software, kỹ năng C#, ASP.NET Core, SQL Server và học vấn.',
       };
     case 'contact':
       return {
-        title: `Liên hệ báo giá & tuyển dụng — ${brand}`,
+        title: `Liên hệ — ${brand}`,
         description:
-          'Kết nối trực tiếp qua Zalo, Facebook, Điện thoại hoặc Gmail để nhận tư vấn và báo giá làm Web App theo yêu cầu.',
+          'Liên hệ trực tiếp qua Zalo, điện thoại hoặc email về công việc và dự án web.',
       };
     case 'home':
     default:
       return {
-        title: `${brand} — Kỹ sư Phần mềm & Phát triển Web App theo yêu cầu`,
+        title: `${brand} — .NET Software Developer tại Đà Nẵng`,
         description:
-          'Kỹ sư phần mềm Full-Stack chuyên thiết kế & phát triển Web App theo yêu cầu chuẩn SEO, tải nhanh, tối ưu vận hành. Liên hệ trực tiếp qua Zalo, Facebook, SĐT hoặc Gmail.',
+          '.NET developer hơn 4 năm kinh nghiệm: ASP.NET Core, SQL, web app doanh nghiệp. Liên hệ qua Zalo, điện thoại hoặc email.',
       };
   }
 }

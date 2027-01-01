@@ -73,13 +73,13 @@ export function CaseStudyDetailPage({
         {/* Quantified Results Strip */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 py-6 border-y border-[#E4E4E7]">
           <div className="space-y-1">
-            <p className="text-xs text-[#71717A]">Tác động chính</p>
+            <p className="text-xs text-[#71717A]">Phạm vi</p>
             <p className="text-base font-semibold text-[#111113] tabular-nums">
               {study.headlineMetric}
             </p>
           </div>
           <div className="space-y-1">
-            <p className="text-xs text-[#71717A]">Hiệu quả bền vững</p>
+            <p className="text-xs text-[#71717A]">Điểm nổi bật</p>
             <p className="text-base font-semibold text-[#111113] tabular-nums">
               {study.secondaryMetric}
             </p>
@@ -95,7 +95,7 @@ export function CaseStudyDetailPage({
           <section className="py-8 first:pt-0 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
             <h2 className="md:col-span-4 font-display text-lg font-semibold text-[#111113]">
               <span className="font-mono text-xs text-[#71717A] mr-2 tabular-nums">01.</span>
-              Bài toán thực tế
+              Bài toán
             </h2>
             <p className="md:col-span-8 text-[15px] sm:text-base text-[#52525B] leading-[1.75]">
               {study.story.problem}
@@ -105,7 +105,7 @@ export function CaseStudyDetailPage({
           <section className="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
             <h2 className="md:col-span-4 font-display text-lg font-semibold text-[#111113]">
               <span className="font-mono text-xs text-[#71717A] mr-2 tabular-nums">02.</span>
-              Cách tiếp cận sản phẩm
+              Cách tiếp cận
             </h2>
             <p className="md:col-span-8 text-[15px] sm:text-base text-[#52525B] leading-[1.75]">
               {study.story.approach}
@@ -125,7 +125,7 @@ export function CaseStudyDetailPage({
           <section className="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
             <h2 className="md:col-span-4 font-display text-lg font-semibold text-[#111113]">
               <span className="font-mono text-xs text-[#71717A] mr-2 tabular-nums">04.</span>
-              Kết quả sau triển khai
+              Hiện trạng
             </h2>
             <p className="md:col-span-8 text-[15px] sm:text-base text-[#52525B] leading-[1.75]">
               {study.story.outcome}

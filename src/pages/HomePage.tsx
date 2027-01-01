@@ -32,14 +32,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 </p>
 
                 <h1 className="mt-5 font-display text-[clamp(2.25rem,4vw,3.5rem)] font-semibold tracking-tight leading-[1.12] text-[#111113]">
-                  Biến bài toán vận hành thành Web App tinh gọn, chạy nhanh và chuẩn SEO.
+                  Lập trình viên .NET xây dựng backend và web app cho doanh nghiệp.
                 </h1>
 
                 <p className="mt-6 text-base sm:text-[17px] text-[#52525B] leading-[1.68] max-w-[60ch]">
-                  Tôi là <strong className="font-semibold text-[#111113]">Nguyễn Kim An</strong> —
-                  kỹ sư phần mềm tập trung vào sản phẩm. Tôi đồng hành cùng doanh nghiệp xây dựng
-                  ứng dụng web may đo theo đúng quy trình thực tế, đồng thời sẵn sàng gia nhập các
-                  đội ngũ kỹ thuật đề cao chất lượng giao diện và kỷ luật mã nguồn.
+                  Tôi là <strong className="font-semibold text-[#111113]">Nguyễn Kim An</strong> — .NET
+                  developer tại Đà Nẵng, hơn 4 năm làm việc tại FPT Software với API, cơ sở dữ liệu và
+                  ứng dụng web doanh nghiệp, từng dẫn dắt nhóm 9–13 người.
                 </p>
               </div>
 
@@ -49,7 +48,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   onClick={(event) => handleLinkClick(event, '/lien-he')}
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-medium text-white bg-[#1D4ED8] rounded-md hover:bg-[#1E40AF] transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
-                  <span>Trao đổi báo giá qua Zalo / Gmail</span>
+                  <span>Liên hệ trao đổi</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
 
@@ -69,9 +68,9 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <div className="h-full min-h-[280px] sm:min-h-[360px] overflow-hidden rounded-xl border border-[#E4E4E7] bg-white">
                 <ResilientImage
                   src={PROFILE_INFO.heroImage}
-                  alt="Không gian làm việc tối giản của kỹ sư sản phẩm Nguyễn Kim An với bản phác thảo kiến trúc Web App và máy tính xách tay"
-                  fallbackTitle="Không gian thiết kế & lập trình sản phẩm"
-                  className="w-full h-full object-cover"
+                  alt="Bản thiết kế giao diện PancrasERP với dữ liệu minh họa"
+                  fallbackTitle="PancrasERP"
+                  className="w-full h-full object-cover object-left-top"
                   priority
                 />
               </div>
@@ -104,7 +103,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <div className="max-w-xl">
               <p className="text-xs font-medium text-[#1D4ED8]">Dự án tiêu biểu</p>
               <h2 className="mt-3 font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#111113]">
-                Từ bài toán thực tế đến kết quả đo lường
+                Những hệ thống đang xây dựng
               </h2>
             </div>
 
@@ -187,11 +186,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <div className="space-y-3">
               <p className="text-xs font-medium text-[#1D4ED8]">Dành cho Doanh nghiệp & Startup</p>
               <h2 className="font-display text-2xl font-semibold tracking-tight text-[#111113]">
-                Cần xây dựng Web App hoặc Website chuẩn SEO?
+                Cần xây dựng website hoặc web app?
               </h2>
               <p className="text-sm sm:text-[15px] text-[#52525B] leading-relaxed">
-                Xem chi tiết 4 hạng mục dịch vụ, quy trình triển khai minh bạch và trao đổi báo giá
-                trực tiếp qua Zalo, Facebook, SĐT hoặc Gmail.
+                Xem 4 hạng mục dịch vụ, quy trình triển khai và trao đổi trực tiếp qua Zalo, điện thoại
+                hoặc email.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -220,8 +219,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 Tìm hiểu hồ sơ kỹ sư & kinh nghiệm dự án
               </h2>
               <p className="text-sm sm:text-[15px] text-[#52525B] leading-relaxed">
-                Xem đầy đủ quá trình làm việc, năng lực React / TypeScript / Full-Stack và các tiêu
-                chuẩn chất lượng kỹ thuật tôi áp dụng mỗi ngày.
+                Quá trình làm việc tại FPT Software, kỹ năng .NET / SQL, học vấn và cách tôi làm việc
+                trong nhóm.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-4 pt-2">
