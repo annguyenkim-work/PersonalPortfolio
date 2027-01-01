@@ -1,33 +1,17 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
-import fs from 'fs';
-import path from 'path';
-import {defineConfig} from 'vite';
+import path from 'node:path';
+import {defineConfig, loadEnv} from 'vite';
+import {seoPlugin} from './seo-plugin.ts';
 
-export default defineConfig(() => {
+export default defineConfig(({mode}) => {
+  const siteUrl = (loadEnv(mode, process.cwd(), 'SITE_URL').SITE_URL ?? '').replace(/\/+$/, '');
+
   return {
-    plugins: [
-      react(),
-      tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
-      {
-        name: 'copy-unbundled-src-assets',
-        apply: 'build',
-        closeBundle(error?: Error): void {
-          if (error) {
-            return;
-          }
-          const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
-          if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
-          }
-        },
-      },
-    ],
+    plugins: [react(), tailwindcss(), seoPlugin(siteUrl)],
+    define: {
+      'import.meta.env.SITE_URL': JSON.stringify(siteUrl),
+    },
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.
     optimizeDeps: {
@@ -36,7 +20,7 @@ export default defineConfig(() => {
     resolve: {
       dedupe: ['react', 'react-dom'],
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(import.meta.dirname, '.'),
       },
     },
     server: {

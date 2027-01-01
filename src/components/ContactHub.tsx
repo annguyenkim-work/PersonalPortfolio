@@ -87,14 +87,14 @@ export function ContactHub({
       setBriefCopied(true);
       window.setTimeout(() => setBriefCopied(false), 3200);
     } catch {
-      setValidationError('Trình duyệt không hỗ trợ sao chép tự động. Bạn có thể gửi trực tiếp qua Gmail bên cạnh.');
+      setValidationError('Trình duyệt không hỗ trợ sao chép tự động. Bạn có thể bấm nút gửi email bên cạnh.');
     }
   };
 
   const handleMailClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
     if (!details.trim() && !senderName.trim()) {
       event.preventDefault();
-      setValidationError('Bạn hãy nhập tên hoặc vài dòng mô tả ngắn trước khi mở Gmail.');
+      setValidationError('Bạn hãy nhập tên hoặc vài dòng mô tả ngắn trước khi gửi email.');
       return;
     }
     setValidationError('');
@@ -199,7 +199,7 @@ export function ContactHub({
                   Soạn nhanh yêu cầu báo giá hoặc lịch trao đổi
                 </h3>
                 <p className="text-sm text-[#52525B]">
-                  Điền nhanh 3 thông tin để tạo nội dung gửi thẳng qua Gmail hoặc sao chép dán vào
+                  Điền nhanh 3 thông tin để tạo nội dung gửi qua email hoặc sao chép dán vào
                   Zalo / Facebook (không lưu dữ liệu trên máy chủ).
                 </p>
               </div>
@@ -326,7 +326,7 @@ export function ContactHub({
                   className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#1D4ED8] rounded-md hover:bg-[#1E40AF] transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   <Mail className="w-4 h-4" aria-hidden="true" />
-                  <span>Mở Gmail gửi ngay</span>
+                  <span>Mở ứng dụng email để gửi</span>
                 </a>
 
                 <button

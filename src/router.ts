@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { CASE_STUDIES, PROFILE_INFO } from './data/siteContent';
+import { CASE_STUDIES, PROFILE_INFO } from './data/siteContent.ts';
 
 export type AppRoute =
   | { page: 'home' }
@@ -127,7 +127,8 @@ export function useAppRouter() {
     updateMeta('meta[name="twitter:title"]', 'content', seo.title);
     updateMeta('meta[name="twitter:description"]', 'content', seo.description);
 
-    const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
+    const origin = import.meta.env.SITE_URL || window.location.origin;
+    const canonicalUrl = `${origin}${window.location.pathname.replace(/\/+$/, '') || '/'}`;
     updateMeta('link[rel="canonical"]', 'href', canonicalUrl, () => {
       const link = document.createElement('link');
       link.setAttribute('rel', 'canonical');
